@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Создание персонажа — Underlands</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    
+    
+    <div class="container">
+        <h1 class="game-title">Создание персонажа</h1>
+        
+        <!-- Форма создания -->
+        <form id="characterForm" class="character-form">
+            <!-- Поле Имя -->
+            <div class="form-group">
+                <label for="charName" class="form-label">Имя персонажа (2-16 букв, кириллица, без символов)</label>
+                <input type="text" id="charName" name="charName" class="form-input" required maxlength="20" placeholder="Введите имя">
+            </div>
+
+            <!-- Выбор расы -->
+            <div class="form-group">
+                <label for="race" class="form-label">Раса</label>
+                <select id="race" name="race" class="form-select">
+                    <option value="human">Человек</option>
+                    <option value="elf">Эльф</option>
+                </select>
+            </div>
+
+            <!-- Выбор пола -->
+            <div class="form-group">
+                <label for="gender" class="form-label">Пол</label>
+                <select id="gender" name="gender" class="form-select">
+                    <option value="male">Мужчина</option>
+                    <option value="female">Женщина</option>
+                    <option value="other">Тело</option>
+                </select>
+            </div>
+
+            <!-- Кнопка создания -->
+            <button type="submit" class="create-button">Создать</button>
+        </form>
+    </div>
+
+    <script src="create-character.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+/* 1. Подключаем твой шрифт */
+@font-face {
+    font-family: 'MyGameFont';
+    src: url('vinque.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 2. Общие сбросы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Центрируем всё вертикально и горизонтально */
+body {
+    font-family: 'MyGameFont', 'Courier New', monospace;
+    background: #1e1f1f;
+    color: #cec6c6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;   /* <-- элементы друг под другом, а не в строку */
+    align-items: center;      /* центрирование по горизонтали */
+    justify-content: center;  /* центрирование по вертикали */
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Картинка над заголовком */
+.game-logo {
+    display: block;
+    width: 300px;            /* фикс. ширина, можно поменять */
+    height: auto;
+    margin: 0 auto 1.5rem auto; /* отступ снизу и центрирование */
+}
+
+/* Заголовок большим шрифтом */
+.game-title {
+    font-size: 3.2rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    word-break: break-word;
+    color: #e0dfdb;
+}
+
+/* Описание шрифтом поменьше */
+.game-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+    color: #d8d3d1;
+}
+
+/* Кнопка */
+.enter-button {
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0.8rem 2rem;
+    background: #d8dbdd;
+    border: none;
+    color: rgb(24, 23, 23);
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.enter-button:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.enter-button:active {
+    transform: translateY(3px);
+}
+
+/* Адаптация для телефонов (Telegram Mini App) */
+@media (max-width: 500px) {
+    .game-title {
+        font-size: 2.2rem;
+    }
+    .game-description {
+        font-size: 1rem;
+    }
+    .enter-button {
+        font-size: 1.2rem;
+        padding: 0.6rem 1.6rem;
+    }
+    .game-logo {
+        width: 140px;   /* чуть меньше на телефонах */
+    }
+}
+
+/* ===== Стили для страницы создания персонажа ===== */
+
+
+
+/* Группа полей */
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+/* Подписи к полям */
+.form-label {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #d8d3d1;
+    letter-spacing: 0.05em;
+}
+
+/* Поле ввода текста */
+.form-input {
+    width: 100%;
+    padding: 0.8rem;
+    font-family: inherit;
+    font-size: 1.1rem;
+    background: #2c2e2e;
+    border: 1px solid #5a5e5e;
+    border-radius: 1rem;
+    color: #ececec;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #a0a8a8;
+    background: #3a3e3e;
+}
+
+/* Выпадающие списки */
+.form-select {
+    width: 100%;
+    padding: 0.8rem;
+    font-family: inherit;
+    font-size: 1.1rem;
+    background: #2c2e2e;
+    border: 1px solid #5a5e5e;
+    border-radius: 1rem;
+    color: #ececec;
+    cursor: pointer;
+}
+
+.form-select:focus {
+    outline: none;
+    border-color: #a0a8a8;
+}
+
+/* Кнопка создания (стилизуем как enter-button, но с небольшим отличием) */
+.create-button {
+   font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0.8rem 2rem;
+    background: #d8dbdd;
+    border: none;
+    color: rgb(24, 23, 23);
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.create-button:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.create-button:active {
+    transform: translateY(3px);
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 500px) {
+    .form-label {
+        font-size: 1rem;
+    }
+    .form-input, .form-select {
+        font-size: 1rem;
+        padding: 0.6rem;
+    }
+    .create-button {
+        font-size: 1.2rem;
+        padding: 0.6rem;
+    }
+    .container {
+        padding: 1rem;
+    }
+}
